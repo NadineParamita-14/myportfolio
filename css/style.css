@@ -45,7 +45,13 @@
 /* ── reset ─────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+/* mobile: tanpa highlight kotak saat tap, tanpa zoom ganda */
+a, button, input, .tilt { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+
+/* judul dua baris selalu patah secara proporsional */
+.section-head h2, .contact-card h2 { text-wrap: balance; }
 
 body {
   font-family: var(--font-body);
@@ -1504,9 +1510,18 @@ body.intro .page {
   .contact-card { padding: 60px 24px; border-radius: 32px; }
   .contact-note { font-size: .7rem; letter-spacing: .04em; }
   .footer { flex-direction: column; text-align: center; }
-  .ai-widget { right: 14px; bottom: 14px; }
-  .ai-panel { bottom: 78px; }
+  /* widget AI: hormati home-indicator iOS, panel lebih lebar */
+  .ai-widget { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .ai-panel { bottom: 78px; width: min(380px, calc(100vw - 28px)); }
+  /* 16px = ambang iOS agar fokus input tidak memicu zoom otomatis */
+  .ai-input input { font-size: 1rem; }
   .ai-teaser { max-width: 232px; bottom: 80px; }
+
+  /* kartu skill lebih ringkas */
+  .skill-card { padding: 24px 22px; }
+  .skill-card h3 { font-size: 1.15rem; }
+  .skill-icon { width: 48px; height: 48px; border-radius: 15px; margin-bottom: 14px; }
+  .skill-bars { gap: 11px; margin-bottom: 16px; }
 
   /* ritme vertikal lebih rapat: konten utama lebih cepat terlihat */
   .hero { padding: 118px 0 46px; }
