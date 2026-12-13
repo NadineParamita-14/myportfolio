@@ -1507,6 +1507,65 @@ body.intro .page {
   .skills-grid { grid-auto-rows: 1fr; }
 }
 
+/* ── trim ukuran di layar lebar (≥1400px) agar proporsional di zoom 100% ── */
+@media (min-width: 1400px) {
+  :root { --container: min(1320px, calc(100% - 64px)); }
+
+  /* navbar ikut menyempit */
+  .nav { --nav-w: min(1080px, calc(100% - 44px)); }
+  .nav.scrolled { --nav-w: min(860px, calc(100% - 44px)); }
+
+  /* hero */
+  .hero { padding: 148px 0 60px; min-height: clamp(600px, 92svh, 920px); }
+  .hero-title { font-size: clamp(2.6rem, 4.6vw, 4.1rem); }
+  .hero-badge { font-size: .8rem; margin-bottom: 22px; }
+  .hero-type { font-size: clamp(.95rem, 1.8vw, 1.1rem); margin-bottom: 16px; }
+  .hero-desc { font-size: 1rem; max-width: 440px; margin-bottom: 28px; }
+  .hero-actions { margin-bottom: 24px; }
+  .hero-photo { width: min(300px, 70%); margin-bottom: -48px; }
+  .hero-card-main { padding: 20px; }
+  .card-code { font-size: .76rem; padding: 13px 16px; }
+  .float-ico { width: 32px; height: 32px; }
+  .hero-card-float { padding: 10px 14px; }
+  .hero-card-float b { font-size: .78rem; }
+
+  /* tombol */
+  .btn { padding: 12px 22px; font-size: .9rem; }
+  .btn-lg { padding: 14px 26px; font-size: .92rem; }
+
+  /* section umum */
+  .section { padding: 84px 0 24px; }
+  .section-head { margin-bottom: 44px; }
+  .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+  .section-desc { font-size: .98rem; margin-top: 12px; }
+
+  /* kartu-kartu */
+  .skill-card { padding: 26px; }
+  .skill-card h3 { font-size: 1.2rem; }
+  .skill-icon { width: 50px; height: 50px; border-radius: 16px; margin-bottom: 16px; }
+  .fact-card { padding: 18px; }
+  .edu-card { padding: 24px; }
+  .tl-card { padding: 20px 24px; }
+  .about-text p { font-size: .98rem; }
+  .about-lead { font-size: 1.1rem !important; }
+
+  /* galeri proyek horizontal */
+  .hscroll-track { gap: 20px; }
+  .hscroll-track .project-card { flex: 0 0 clamp(300px, 23vw, 380px); }
+  .project-thumb { height: 138px; }
+  .project-body { padding: 20px; }
+  .project-body h3 { font-size: 1.08rem; }
+  .project-body p { font-size: .88rem; }
+
+  /* contact + footer */
+  .contact-card { padding: 62px 40px; }
+  .contact-card h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+  .footer { margin-top: 48px; }
+
+  /* marquee lebih kecil */
+  .marquee-group span { font-size: 1.05rem; }
+}
+
 /* ── reduced motion ────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
