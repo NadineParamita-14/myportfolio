@@ -1481,9 +1481,12 @@ body.intro .page {
   .about-grid, .skills-grid { grid-template-columns: 1fr; }
   .about-facts { grid-template-columns: 1fr; }
   .edu-grid { grid-template-columns: 1fr; }
-  /* kartu proyek jadi carousel geser di layar kecil */
-  .hscroll-track { gap: 16px; padding: 18px 4px 24px; }
-  .hscroll-track .project-card { flex-basis: min(86vw, 360px); scroll-snap-align: start; }
+  /* kartu proyek jadi carousel geser di layar kecil — ujung kartu berikutnya
+     sedikit terlihat sebagai petunjuk swipe */
+  .hscroll-track { gap: 14px; padding: 16px 4px 22px; scroll-padding-left: 4px; }
+  .hscroll-track .project-card { flex-basis: calc(100vw - 84px); scroll-snap-align: start; }
+  .project-thumb { height: 132px; }
+  .project-body p { font-size: .88rem; }
   .hscroll-progress { max-width: none; }
   .hero-card-float { position: static; margin-top: 14px; animation: none; width: fit-content; }
   .hero-visual { display: flex; flex-direction: column; gap: 0; }
@@ -1492,14 +1495,28 @@ body.intro .page {
   /* keep Fruit Ninja pinned to the card corner on mobile too */
   .hero-card-main .float-c { position: absolute; top: auto; bottom: -24px; right: -4px; margin: 0; width: auto; }
   .hero-photo { width: min(240px, 58%); margin-bottom: -26px; }
+  /* jangan sampai teks sekolah tertutup kartu Fruit Ninja yang nempel di pojok */
+  .hero-card-main .card-sub-school { padding-right: 112px; }
   .orb-hero-1, .orb-hero-2, .orb-hero-3 { display: none; }
   .orb-contact-1 { width: 90px; height: 90px; top: 26px; left: 4%; }
   .orb-contact-2 { width: 60px; height: 60px; bottom: 34px; right: 5%; }
 
   .contact-card { padding: 60px 24px; border-radius: 32px; }
+  .contact-note { font-size: .7rem; letter-spacing: .04em; }
   .footer { flex-direction: column; text-align: center; }
   .ai-widget { right: 14px; bottom: 14px; }
   .ai-panel { bottom: 78px; }
+  .ai-teaser { max-width: 232px; bottom: 80px; }
+
+  /* ritme vertikal lebih rapat: konten utama lebih cepat terlihat */
+  .hero { padding: 118px 0 46px; }
+  .hero-inner { gap: 54px; }
+  .hero-badge { margin-bottom: 18px; }
+  .hero-desc { font-size: 1rem; margin-bottom: 26px; }
+  .section { padding-top: 72px; }
+  .section-head { margin-bottom: 34px; }
+  .marquee { padding: 18px 0; }
+  .marquee-group span { font-size: 1rem; }
 }
 
 /* ── equal card heights per grid (desktop, multi-column) ── */

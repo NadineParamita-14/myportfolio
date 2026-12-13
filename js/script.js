@@ -385,6 +385,9 @@ document.getElementById("year").textContent = new Date().getFullYear();
       section.style.height = "";
       track.style.transform = "";
       setBar(track.scrollWidth > track.clientWidth ? track.scrollLeft / (track.scrollWidth - track.clientWidth) : 0);
+      // mode carousel native: kartu langsung tampil — sliver kartu berikutnya
+      // terlalu kecil untuk memicu reveal via IntersectionObserver
+      track.querySelectorAll("[data-reveal]").forEach((c) => c.classList.add("revealed"));
       return;
     }
     max = Math.max(track.scrollWidth - viewport.clientWidth, 0);
