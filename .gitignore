@@ -1,0 +1,13 @@
+# file preview/kerja lokal — tidak ikut ke repo
+_*.png
+preview_*.png
+_t_preview.html
+
+# sistem
+.claude/
+Thumbs.db
+.DS_Store
+
+# vercel
+.vercel/
+node_modules/

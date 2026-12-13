@@ -1,0 +1,5 @@
+# file preview/kerja lokal — tidak ikut ter-deploy
+_*.png
+preview_*.png
+_t_preview.html
+.claude/

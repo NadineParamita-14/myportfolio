@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nadine Paramita | AI &amp; Machine Learning Portfolio</title>
+  <meta name="description" content="Portfolio of Nadine Paramita, Informatics student crafting intelligent systems across Machine Learning, Deep Learning, Computer Vision, and NLP." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23FF8A66'/><stop offset='1' stop-color='%23FF6FA5'/></linearGradient></defs><circle cx='50' cy='50' r='46' fill='url(%23g)'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>N</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="intro">
+
+  <!-- ══════════════ PRELOADER ══════════════ -->
+  <div class="preloader" id="preloader">
+    <span class="loader-ghost" aria-hidden="true">Nadine</span>
+
+    <div class="loader-inner">
+      <span class="loader-name" aria-label="Nadine"><i style="--i:0">N</i><i style="--i:1">a</i><i style="--i:2">d</i><i style="--i:3">i</i><i style="--i:4">n</i><i style="--i:5">e</i></span>
+      <span class="loader-tag" id="loaderTag">machine learning</span>
+      <div class="loader-row" aria-hidden="true">
+        <span class="loader-line"><i id="loaderFill"></i><b class="loader-dot" id="loaderDot"></b></span>
+        <span class="loader-count" id="loaderCount">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ══════════════ AURORA BACKGROUND ══════════════ -->
+  <div class="aurora" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- wrapper untuk transisi masuk yang lembut (di-settle oleh JS saat loader selesai) -->
+  <div class="page">
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-logo" aria-label="Nadine — back to top">
+      <span class="logo-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M6.5 18.5v-13l11 13v-13"/><circle cx="6.5" cy="5.5" r="1.7" fill="currentColor" stroke="none"/><circle cx="6.5" cy="18.5" r="1.7" fill="currentColor" stroke="none"/><circle cx="17.5" cy="18.5" r="1.7" fill="currentColor" stroke="none"/><circle cx="17.5" cy="5.5" r="1.7" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="logo-text">Nadine</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link active">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#journey" class="nav-link">Journey</a>
+      <a href="#contact" class="nav-link nav-cta">Contact&nbsp;<span>↗</span></a>
+    </nav>
+
+    <button class="nav-burger" id="navBurger" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge" data-reveal>
+          <span class="badge-pulse"></span>
+          Open to AI / ML opportunities
+        </span>
+
+        <h1 class="hero-title" data-reveal data-delay="1">
+          <span class="hero-hello">Hi, I'm</span>
+          Nadine<br />
+          <span class="grad-text">Paramita</span>
+        </h1>
+
+        <div class="hero-type" data-reveal data-delay="2">
+          <span id="typewriter"></span><span class="type-line">_</span>
+        </div>
+
+        <p class="hero-desc" data-reveal data-delay="3">
+          7th semester Informatics student, building
+          <b>machine learning</b>, <b>computer vision</b> &amp; <b>NLP</b> systems
+          from real data. A model only matters to me when it can explain itself.
+        </p>
+
+        <div class="hero-actions" data-reveal data-delay="4">
+          <a href="#projects" class="btn btn-primary magnetic">
+            Explore my work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost magnetic">Let's talk</a>
+        </div>
+
+        <div class="hero-socials" data-reveal data-delay="5">
+          <a href="https://github.com/NadineParamita-14" target="_blank" rel="noopener" class="social-chip" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C16.7 4.7 17.7 5 17.7 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/nadineparamita" target="_blank" rel="noopener" class="social-chip" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0ZM.2 8.4h4.6V24H.2V8.4Zm7.7 0h4.4v2.1h.1c.6-1.2 2.1-2.4 4.4-2.4 4.7 0 5.6 3.1 5.6 7.1V24h-4.6v-7.7c0-1.8 0-4.2-2.6-4.2s-3 2-3 4.1V24H7.9V8.4Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/nadinnparamita" target="_blank" rel="noopener" class="social-chip" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 3.1a6.7 6.7 0 1 0 0 13.4 6.7 6.7 0 0 0 0-13.4Zm0 11a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6Zm6.9-11.3a1.6 1.6 0 1 1-3.2 0 1.6 1.6 0 0 1 3.2 0Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Floating glass panel -->
+      <div class="hero-visual" data-reveal data-delay="3">
+        <div class="hero-photo">
+          <div class="photo-glow" aria-hidden="true"></div>
+          <div class="photo-ring" aria-hidden="true"></div>
+          <div class="photo-ring photo-ring-2" aria-hidden="true"></div>
+          <img class="photo-img" src="assets/nadine.webp" alt="Portrait of Nadine Paramita" />
+        </div>
+        <div class="orb orb-hero-1" aria-hidden="true"></div>
+        <div class="orb orb-hero-2" aria-hidden="true"></div>
+        <div class="orb orb-hero-3" aria-hidden="true"></div>
+        <div class="hero-card hero-card-main">
+          <div class="card-head">
+            <span class="card-ava">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.4"/><path d="M7.8 7.4 10.2 10.4M16.2 7.4 13.8 10.4M7.8 16.6 10.2 13.6M16.2 16.6 13.8 13.6"/></svg>
+            </span>
+            <div>
+              <p class="card-title">model_card.yml</p>
+              <p class="card-sub">nadine-ai · v2026</p>
+            </div>
+            <span class="card-status">● live</span>
+          </div>
+          <pre class="card-code"><code><span class="c-k">model</span>: <span class="c-s">"nadine_paramita"</span>
+<span class="c-k">stack</span>: [<span class="c-s">"python"</span>, <span class="c-s">"tensorflow"</span>]
+<span class="c-k">domains</span>: [<span class="c-s">"cv"</span>, <span class="c-s">"nlp"</span>, <span class="c-s">"forecast"</span>]
+<span class="c-k">explainability</span>: <span class="c-s">"SHAP: true"</span></code></pre>
+          <p class="card-sub card-sub-school">informatics · UIN Sunan Kalijaga Yogyakarta</p>
+
+          <div class="hero-card hero-card-float float-c">
+            <span class="float-ico ico-lav">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="2.4"/></svg>
+            </span>
+            <div><b>Fruit Ninja CV</b><span>real-time tracking</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card hero-card-float float-a">
+          <span class="float-ico ico-coral">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg>
+          </span>
+          <div><b>Fraud Detector</b><span>SHAP explainable</span></div>
+        </div>
+        <div class="hero-card hero-card-float float-b">
+          <span class="float-ico ico-mint">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H6l-3 3V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg>
+          </span>
+          <div><b>CS Chatbot</b><span>LinkIT 360 · internship</span></div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span class="mouse"><span class="wheel"></span></span>
+      scroll
+    </a>
+  </section>
+
+  <!-- ══════════════ MARQUEE ══════════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Python<i>·</i></span><span>TensorFlow<i>·</i></span><span>Keras<i>·</i></span>
+        <span>Scikit-learn<i>·</i></span><span>XGBoost<i>·</i></span><span>Computer Vision<i>·</i></span>
+        <span>OpenCV<i>·</i></span><span>MediaPipe<i>·</i></span><span>Deep Learning<i>·</i></span>
+        <span>CNN<i>·</i></span><span>LSTM<i>·</i></span><span>NLP<i>·</i></span>
+        <span>SHAP<i>·</i></span><span>Pandas<i>·</i></span><span>NumPy<i>·</i></span>
+        <span>Matplotlib<i>·</i></span><span>Seaborn<i>·</i></span><span>LLM<i>·</i></span>
+        <span>RAG<i>·</i></span><span>Prompt Engineering<i>·</i></span><span>Jupyter<i>·</i></span>
+        <span>Google Colab<i>·</i></span><span>Git<i>·</i></span><span>Data Storytelling<i>·</i></span>
+      </div>
+      <div class="marquee-group">
+        <span>Python<i>·</i></span><span>TensorFlow<i>·</i></span><span>Keras<i>·</i></span>
+        <span>Scikit-learn<i>·</i></span><span>XGBoost<i>·</i></span><span>Computer Vision<i>·</i></span>
+        <span>OpenCV<i>·</i></span><span>MediaPipe<i>·</i></span><span>Deep Learning<i>·</i></span>
+        <span>CNN<i>·</i></span><span>LSTM<i>·</i></span><span>NLP<i>·</i></span>
+        <span>SHAP<i>·</i></span><span>Pandas<i>·</i></span><span>NumPy<i>·</i></span>
+        <span>Matplotlib<i>·</i></span><span>Seaborn<i>·</i></span><span>LLM<i>·</i></span>
+        <span>RAG<i>·</i></span><span>Prompt Engineering<i>·</i></span><span>Jupyter<i>·</i></span>
+        <span>Google Colab<i>·</i></span><span>Git<i>·</i></span><span>Data Storytelling<i>·</i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="section" id="about">
+    <div class="section-head" data-reveal>
+      <h2>Curious first,<br /><span class="grad-text">careful with data.</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <p class="about-lead">
+          I'm <b>Nadine Paramita</b>, an Informatics student in love with the moment
+          a model finally <i>clicks</i> — and with the SHAP plot explaining <i>why</i>.
+        </p>
+        <p>
+          My work spans fraud detection, Bitcoin forecasting, review sentiment, and a webcam
+          turned game controller — always the full journey from EDA to explainability, because
+          a model you can't explain is a model you can't trust.
+        </p>
+        <p>
+          Beyond classic ML, I'm exploring the LLM era: prompt engineering as a daily driver,
+          RAG in progress (the same principle Nova runs on), with AI agents and MLOps next up.
+        </p>
+        <p>Looking for a team where I can build things that actually matter.</p>
+
+        <div class="about-chips">
+          <span class="chip chip-peach">Explainable ML enthusiast</span>
+          <span class="chip chip-sky">Bahasa Indonesia · English</span>
+        </div>
+      </div>
+
+      <div class="about-facts" data-reveal data-delay="1">
+        <div class="fact-card tilt">
+          <span class="fact-label fl-now">internship</span>
+          <p><b>AI Engineer Intern</b> at LinkIT 360 (Sep – Dec 2026), building an NLP customer-service chatbot.</p>
+        </div>
+        <div class="fact-card tilt" data-delay="1">
+          <span class="fact-label fl-award">award</span>
+          <p><b>Top 15 Best Capstone</b> (NeoKarir) at Coding Camp by DBS Foundation.</p>
+        </div>
+        <div class="fact-card tilt" data-delay="2">
+          <span class="fact-label fl-sch">scholarship</span>
+          <p><b>Bank Indonesia Scholarship</b> via GenBI, 2025–2026.</p>
+        </div>
+        <div class="fact-card tilt" data-delay="3">
+          <span class="fact-label fl-org">organization</span>
+          <p><b>Head of Public Relations</b> at the Informatics Study Club, UIN Sunan Kalijaga.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section class="section" id="skills">
+    <div class="section-head" data-reveal>
+      <h2>The stack behind<br /><span class="grad-text">the models.</span></h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <div class="skill-icon ico-coral">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 19 10 12 14 15.5 20 7"/><circle cx="20" cy="7" r="1.8" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <h3>Core ML</h3>
+        <p>Classic algorithms done carefully: clean pipelines and honest evaluation.</p>
+        <div class="skill-bars">
+          <div class="bar"><span class="bar-label">Scikit-learn</span><span class="bar-track"><i data-w="85%"></i></span><span class="bar-val">85%</span></div>
+          <div class="bar"><span class="bar-label">Feature Engineering</span><span class="bar-track"><i data-w="82%"></i></span><span class="bar-val">82%</span></div>
+          <div class="bar"><span class="bar-label">SHAP / Explainability</span><span class="bar-track"><i data-w="78%"></i></span><span class="bar-val">78%</span></div>
+        </div>
+        <div class="skill-tags"><span>XGBoost</span><span>Class imbalance</span><span>Cross-validation</span></div>
+      </div>
+
+      <div class="skill-card" data-reveal data-delay="1">
+        <div class="skill-icon ico-lav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".45"/></svg>
+        </div>
+        <h3>Deep Learning</h3>
+        <p>Neural networks that see, read, and predict: CNNs, LSTM, and friends.</p>
+        <div class="skill-bars">
+          <div class="bar"><span class="bar-label">TensorFlow / Keras</span><span class="bar-track"><i data-w="82%"></i></span><span class="bar-val">82%</span></div>
+          <div class="bar"><span class="bar-label">CNN Architectures</span><span class="bar-track"><i data-w="80%"></i></span><span class="bar-val">80%</span></div>
+          <div class="bar"><span class="bar-label">LSTM · Seq2Seq</span><span class="bar-track"><i data-w="75%"></i></span><span class="bar-val">75%</span></div>
+        </div>
+        <div class="skill-tags"><span>Transfer learning</span><span>Teacher forcing</span><span>Regularization</span></div>
+      </div>
+
+      <div class="skill-card" data-reveal data-delay="2">
+        <div class="skill-icon ico-mint">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Vision &amp; Language</h3>
+        <p>Teaching machines to read images and human opinion, in real time.</p>
+        <div class="skill-bars">
+          <div class="bar"><span class="bar-label">OpenCV / MediaPipe</span><span class="bar-track"><i data-w="78%"></i></span><span class="bar-val">78%</span></div>
+          <div class="bar"><span class="bar-label">NLP &amp; Sentiment</span><span class="bar-track"><i data-w="80%"></i></span><span class="bar-val">80%</span></div>
+          <div class="bar"><span class="bar-label">Real-time inference</span><span class="bar-track"><i data-w="72%"></i></span><span class="bar-val">72%</span></div>
+        </div>
+        <div class="skill-tags"><span>Hand tracking</span><span>Text classification</span><span>Data augmentation</span></div>
+      </div>
+
+      <div class="skill-card" data-reveal data-delay="3">
+        <div class="skill-icon ico-sky">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 20V12"/><path d="M12 20V5.5"/><path d="M19 20v-5.5"/><path d="M3.5 20h17"/></svg>
+        </div>
+        <h3>Data &amp; Tools</h3>
+        <p>Everything around the model: cleaning data, plotting it, and shipping code.</p>
+        <div class="skill-bars">
+          <div class="bar"><span class="bar-label">Python</span><span class="bar-track"><i data-w="90%"></i></span><span class="bar-val">90%</span></div>
+          <div class="bar"><span class="bar-label">Pandas · NumPy</span><span class="bar-track"><i data-w="88%"></i></span><span class="bar-val">88%</span></div>
+          <div class="bar"><span class="bar-label">Git &amp; GitHub</span><span class="bar-track"><i data-w="84%"></i></span><span class="bar-val">84%</span></div>
+        </div>
+        <div class="skill-tags"><span>Jupyter</span><span>Google Colab</span><span>Matplotlib · Seaborn</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PROJECTS · HORIZONTAL SCROLL ══════════════ -->
+  <section class="section hscroll-section" id="projects">
+    <div class="hscroll-pin">
+
+    <div class="section-head" data-reveal>
+      <h2>Selected work,<br /><span class="grad-text">all open source.</span></h2>
+      <p class="section-desc">Nine projects across agents, fraud, forecasting, vision, NLP, networks, and the web.</p>
+    </div>
+
+    <div class="hscroll-viewport">
+    <div class="hscroll-track" id="hscrollTrack" tabindex="0" role="region" aria-label="Selected projects — scrolls sideways">
+
+      <!-- 01 · CS Agent -->
+      <article class="project-card tilt" data-reveal>
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/Chatbot-Pulsa" target="_blank" rel="noopener" style="--g1:#FF7A85; --g2:#E6394B;">
+          <img class="thumb-img" src="assets/project-csagent.webp" alt="CS Agent — WhatsApp AI customer-service bot admin dashboard" loading="lazy" />
+          <span class="project-num">01</span>
+          <span class="thumb-code">chat → AI reply · live</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Conversational AI</span><span>NLP</span><span>Internship</span></div>
+          <h3>CS Agent: WhatsApp AI Bot</h3>
+          <p>AI customer-service agent on <b>WhatsApp</b>, built during my <b>AI Engineer internship at LinkIT 360</b>: intent handling, knowledge-base answers, and a live admin dashboard that monitors chats, AI usage, and sessions.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/Chatbot-Pulsa" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 02 · Credit Fraud Detector -->
+      <article class="project-card tilt" data-reveal data-delay="1">
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/credit-fraud-detector" target="_blank" rel="noopener" style="--g1:#FF9A76; --g2:#FF6FA5;">
+          <img class="thumb-img" src="assets/project-fraud.webp" alt="FraudShield — credit card fraud detection dashboard" loading="lazy" />
+          <span class="project-num">02</span>
+          <span class="thumb-code">model → SHAP.summary_plot()</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Machine Learning</span><span>Finance</span><span>SHAP</span></div>
+          <h3>Credit Fraud Detector</h3>
+          <p>End-to-end financial fraud prediction: EDA on imbalanced transactions, feature engineering, model comparison, and <b>SHAP explainability</b> so every flagged transaction can be trusted.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/credit-fraud-detector" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 03 · NeoKarir -->
+      <article class="project-card tilt" data-reveal data-delay="2">
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/capstone-project-neokarir" target="_blank" rel="noopener" style="--g1:#5AA7F7; --g2:#3ECFAF;">
+          <img class="thumb-img" src="assets/project-neokarir.webp" alt="NeoKarir — AI career platform landing page" loading="lazy" />
+          <span class="project-num">03</span>
+          <span class="thumb-code">profile → career match</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Applied AI</span><span>Recommendation</span><span>Team Capstone</span></div>
+          <h3>NeoKarir: AI Career Platform</h3>
+          <p>AI-driven career development and recommendation platform that bridges skill gaps and optimizes job matching. Built with a team at Coding Camp (DBS Foundation) and ranked <b>Top 15 Best Capstone</b> out of hundreds of participating teams.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/capstone-project-neokarir" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 04 · Fruit Ninja -->
+      <article class="project-card tilt" data-reveal>
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/ComputerVision--Fruit_Ninja_Game" target="_blank" rel="noopener" style="--g1:#FFB36B; --g2:#FF7E5F;">
+          <img class="thumb-img" src="assets/project-fruitninja.webp" alt="Fruit Ninja game controlled by index finger" loading="lazy" />
+          <span class="project-num">04</span>
+          <span class="thumb-code">index_finger → blade</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Computer Vision</span><span>Real-time</span><span>Hand Tracking</span></div>
+          <h3>Fruit Ninja: Finger Controller</h3>
+          <p>A playable Fruit Ninja controlled by your <b>index finger</b>: real-time hand tracking with GPU acceleration turns a webcam into a motion game controller.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/ComputerVision--Fruit_Ninja_Game" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 05 · Animal Image Classification -->
+      <article class="project-card tilt" data-reveal data-delay="1">
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/Computer_Vision_Klasifikasi_Gambar" target="_blank" rel="noopener" style="--g1:#A78BFA; --g2:#FF6FA5;">
+          <img class="thumb-img" src="assets/project-animal.webp" alt="Animal image classification — TF-Lite inference results" loading="lazy" />
+          <span class="project-num">05</span>
+          <span class="thumb-code">tf.keras → CNN classifier</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Deep Learning</span><span>CNN</span><span>Classification</span></div>
+          <h3>Animal Image Classification</h3>
+          <p>CNN-based image classifier for animal species, built as a <b>Coding Camp 2026</b> deep learning submission, from data pipeline and augmentation to training curves and evaluation.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/Computer_Vision_Klasifikasi_Gambar" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 06 · Bitcoin Price Forecasting -->
+      <article class="project-card tilt" data-reveal data-delay="2">
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/Bitcoin-Price-Forecasting-LSTM-Seq2Seq" target="_blank" rel="noopener" style="--g1:#3ECFAF; --g2:#5AA7F7;">
+          <img class="thumb-img" src="assets/project-bitcoin.webp" alt="Bitcoin price forecast vs actual — baseline LSTM and Seq2Seq" loading="lazy" />
+          <span class="project-num">06</span>
+          <span class="thumb-code">Seq2Seq + teacher forcing</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Deep Learning</span><span>Time Series</span><span>LSTM</span></div>
+          <h3>Bitcoin Price Forecasting</h3>
+          <p>Multivariate, multi-step forecasting of BTC prices <b>24 hours ahead</b>, benchmarking an LSTM baseline against a <b>Seq2Seq</b> architecture trained with teacher forcing.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/Bitcoin-Price-Forecasting-LSTM-Seq2Seq" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 07 · Tokopedia Sentiment Analysis -->
+      <article class="project-card tilt" data-reveal>
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/Analisis-Sentimen-Tokopedia" target="_blank" rel="noopener" style="--g1:#5AA7F7; --g2:#A78BFA;">
+          <img class="thumb-img" src="assets/project-sentiment.webp" alt="Tokopedia sentiment inference output" loading="lazy" />
+          <span class="project-num">07</span>
+          <span class="thumb-code">review → {pos, neu, neg}</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>NLP</span><span>Text Mining</span><span>Sentiment</span></div>
+          <h3>Tokopedia Sentiment Analysis</h3>
+          <p>Mining thousands of real user reviews and classifying them into <b>positive, neutral, or negative</b> using Bahasa Indonesia text preprocessing, to see what customers actually feel.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/Analisis-Sentimen-Tokopedia" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 08 · Cooperative Management System -->
+      <article class="project-card tilt" data-reveal data-delay="1">
+        <a class="project-thumb has-img" href="https://github.com/NadineParamita-14/Sistem_Koperasi_Tirta_Makmur" target="_blank" rel="noopener" style="--g1:#2C7A8C; --g2:#134E5E;">
+          <img class="thumb-img" src="assets/project-cooperative.webp" alt="Cooperative management system — Tirta Makmur login page" loading="lazy" />
+          <span class="project-num">08</span>
+          <span class="thumb-code">manual ops → web system</span>
+        </a>
+        <div class="project-body">
+          <div class="project-tags"><span>Web Development</span><span>Internship</span><span>System Design</span></div>
+          <h3>Cooperative Management System</h3>
+          <p>Internal web system for PDAM Tirta Mulia Pemalang, built during my IT internship: replacing manual cooperative workflows with something staff can actually track, certified at the end of the program.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/Sistem_Koperasi_Tirta_Makmur" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+      <!-- 09 · MONETA (in progress) -->
+      <article class="project-card tilt" data-reveal data-delay="2">
+        <div class="project-thumb" style="--g1:#6AAEFB; --g2:#8E7CF8;">
+          <span class="project-big">09</span>
+          <span class="project-num">09</span>
+          <span class="thumb-badge"><i></i>in progress</span>
+          <span class="thumb-code">traffic → anomaly score</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags"><span>AI</span><span>Networking</span><span>Anomaly Detection</span></div>
+          <h3>MONETA: Network Anomaly Monitoring</h3>
+          <p>Network monitoring system with <b>AI-based anomaly detection</b> that watches traffic patterns and flags the suspicious ones before they become incidents — currently under active development.</p>
+          <a class="project-link" href="https://github.com/NadineParamita-14/MONETA" target="_blank" rel="noopener">View on GitHub <i>→</i></a>
+        </div>
+      </article>
+
+    </div>
+    </div>
+
+    <div class="hscroll-footer" data-reveal>
+      <div class="hscroll-progress" aria-hidden="true"><i id="hProgressBar"></i></div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ JOURNEY ══════════════ -->
+  <section class="section" id="journey">
+    <div class="section-head" data-reveal>
+      <h2>The gradient descent<br /><span class="grad-text">so far.</span></h2>
+    </div>
+
+    <div class="journey-grid">
+    <div class="timeline">
+      <div class="timeline-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">sep - dec 2026</span>
+          <h3>AI Engineer Intern at LinkIT 360</h3>
+          <p>Building a <b>customer-service chatbot</b> with NLP at LinkIT 360, South Jakarta (hybrid). My first full AI engineering role, working on a product real users talk to every day.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal data-delay="1">
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">jul 2026</span>
+          <h3>Top 15 Best Capstone: NeoKarir</h3>
+          <p>Our team's <b>NeoKarir</b>, an AI-driven career development and recommendation platform, was ranked <b>Top 15 out of hundreds of teams</b> at Coding Camp powered by DBS Foundation.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal data-delay="2">
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">feb - jul 2026</span>
+          <h3>AI Engineer Cohort at Coding Camp</h3>
+          <p>Selected as an <b>AI Engineer Cohort</b> participant in the Coding Camp powered by DBS Foundation (remote, 6 months): end-to-end machine learning pipelines and applied AI solutions.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal data-delay="3">
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">feb - apr 2026</span>
+          <h3>IT Intern (Web Development) at PDAM Tirta Mulia Pemalang</h3>
+          <p>Developed an <b>internal cooperative management system</b> to streamline operational workflows and improve data transparency. Completed with an internship certificate.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal data-delay="3">
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">2025</span>
+          <h3>GenBI Scholar &amp; Head of Public Relations</h3>
+          <p>Awarded the <b>Bank Indonesia Scholarship</b> (GenBI DIY), and elected <b>Head of the Public Relations Division</b> of the Informatics Study Club at UIN Sunan Kalijaga.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal data-delay="3">
+        <div class="tl-dot"></div>
+        <div class="tl-card tilt">
+          <span class="tl-year">2023</span>
+          <h3>Started Informatics at UIN Sunan Kalijaga Yogyakarta</h3>
+          <p>Began my Informatics degree. The plan from day one: answer every course with a project, not just an assignment. That is where most repos in this portfolio come from.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-col">
+    <div class="edu-grid">
+      <div class="edu-card" data-reveal>
+        <div class="era-top">
+          <span class="era-status st-active">2023 to now</span>
+        </div>
+        <h3>UIN Sunan Kalijaga Yogyakarta</h3>
+        <p class="edu-major mono">Informatics undergraduate · since 2023 · semester 7</p>
+        <p>Main focus: applied machine learning &amp; deep learning. Between classes I ship self-driven AI projects, and currently carry everything I learn straight into my internship work.</p>
+      </div>
+      <div class="edu-card" data-reveal data-delay="1">
+        <div class="era-top">
+          <span class="era-status st-learn">certificates &amp; awards</span>
+        </div>
+        <h3>Paper trail</h3>
+        <p>Top 15 Teams Capstone Project certificate (NeoKarir, Coding Camp by DBS Foundation, Jul 2026) · Internship certificate from PDAM Tirta Mulia Pemalang (Apr 2026) · Capacity building and certification from GENBI DIY 2025.</p>
+        <p class="edu-extra">Currently running: self-directed RAG deep-dive (see <a href="#about">About</a>).</p>
+      </div>
+      <div class="edu-card" data-reveal data-delay="2">
+        <div class="era-top">
+          <span class="era-status st-road">beyond code</span>
+        </div>
+        <h3>The soft side</h3>
+        <p>Public speaking and creative content creation, trained through the GenBI capacity building program. I present ideas as comfortably as I push commits. Based in Yogyakarta, currently working hybrid from Jakarta.</p>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="section" id="contact">
+    <div class="contact-card" data-reveal>
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="orb orb-contact-1" aria-hidden="true"></div>
+      <div class="orb orb-contact-2" aria-hidden="true"></div>
+      <!-- orb mainan: bisa dikejar / ditendang pakai cursor -->
+      <div class="orb orb-pet" id="orbPet" aria-hidden="true"></div>
+
+      <h2>Let's build something<br /><span class="grad-text">cool together.</span></h2>
+      <p class="contact-desc">
+        Whether it's an internship, a collaboration, or just a chat about models,
+        my inbox is always training on new data.
+      </p>
+
+      <div class="contact-actions">
+        <a href="mailto:nadine.riskia14@gmail.com" class="btn btn-primary btn-lg magnetic">
+          Email me
+        </a>
+        <a href="https://www.linkedin.com/in/nadineparamita" target="_blank" rel="noopener" class="btn btn-ghost btn-lg magnetic">LinkedIn</a>
+        <a href="https://github.com/NadineParamita-14" target="_blank" rel="noopener" class="btn btn-ghost btn-lg magnetic">GitHub</a>
+      </div>
+
+      <p class="contact-note">based in Indonesia · open to remote &amp; on-site</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Nadine Paramita · crafted with care, caffeine &amp; gradient descent.</p>
+    <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  </div><!-- /.page -->
+
+  <!-- ══════════════ AI ASSISTANT WIDGET ══════════════ -->
+  <div class="ai-widget" id="aiWidget">
+    <!-- teaser bubble -->
+    <div class="ai-teaser" id="aiTeaser">
+      <button class="ai-teaser-close" id="aiTeaserClose" aria-label="Close">
+        <svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M1 1l8 8M9 1l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <p><b>Try me!</b> I'm <b>Nova</b> — ask anything about Nadine.</p>
+    </div>
+
+    <!-- chat panel -->
+    <div class="ai-panel" id="aiPanel" aria-hidden="true">
+      <div class="ai-head">
+        <div class="ai-avatar">
+          <span class="ai-avatar-mark"><img src="assets/nova-icon.webp" alt="" width="44" height="44" /></span>
+          <i class="ai-status"></i>
+        </div>
+        <div class="ai-head-text">
+          <b>Nova</b>
+          <span>AI Assistant · EN / ID</span>
+        </div>
+        <button class="ai-close" id="aiClose" aria-label="Close chat">
+          <svg width="11" height="11" viewBox="0 0 10 10" fill="none"><path d="M1 1l8 8M9 1l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="ai-messages" id="aiMessages"></div>
+
+      <div class="ai-chips" id="aiChips">
+        <button data-q="Who is Nadine?">About</button>
+        <button data-q="Tell me about her experience">Experience</button>
+        <button data-q="Show me her projects">Projects</button>
+        <button data-q="What are her skills?">Skills</button>
+        <button data-q="What is RAG and is she learning it?">RAG?</button>
+        <button data-q="How do you work?">How you work</button>
+        <button data-q="How can I contact her?">Contact</button>
+      </div>
+
+      <form class="ai-input" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask about projects, skills…" autocomplete="off" />
+        <button type="submit" aria-label="Send">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12 20 4l-4 16-4.5-6.5L4 12Zm7.5 1.5L20 4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- floating button -->
+    <button class="ai-fab" id="aiFab" aria-label="Open AI assistant">
+      <span class="ai-fab-ring"></span>
+      <span class="ai-fab-icon">
+        <img src="assets/nova-icon.webp" alt="" width="64" height="64" />
+      </span>
+    </button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
